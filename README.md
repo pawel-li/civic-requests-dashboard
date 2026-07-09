@@ -1,10 +1,16 @@
 # Civic Requests Dashboard
 
 ## Zadanie rekrutacyjne
+Zadanie polega na implementacji frontendu pod zmocowany backend. w mock-api jest dostepna pelna dokumentacja enpointow.
 
-Twoim zadaniem jest zbudowanie uproszczonego panelu dashboardu dla urzednika, sluzacego do obslugi splywajacych wnioskow obywatelskich, na przyklad o wydanie dokumentu albo zgloszenie awarii. Aplikacja ma charakter back-office i powinna sprawnie przetwarzac dane, ktore zmieniaja sie w czasie rzeczywistym.
+Twoim zadaniem jest zbudowanie uproszczonego panelu dashboardu dla urzednika, sluzacego do obslugi splywajacych wnioskow obywatelskich, na przyklad o wydanie dokumentu albo zgloszenie awarii.
+Nie ma jeszcze gotowego srodowiska backendowego, ale architektura zostala zaplanowana w podejsciu API-First. Warstwa sieciowa w tej aplikacji korzysta z Mock API.
 
-Nie ma jeszcze gotowego srodowiska backendowego, ale architektura zostala zaplanowana w podejsciu API-First. Warstwa sieciowa w tej aplikacji korzysta z Mock API przygotowanego na podstawie dostarczonego kontraktu OpenAPI.
+kryteria:
+ [] widok powinien byc dostepny pod adresem http://localhost:4200
+ [] widok korzysta ze wszystkich enpointow zdefiniowanych w mock-api
+
+Mozesz korzystac ze wszystkich bibliotek jakich chcesz oceniana bedzie funkcjonalnosc jakosc aplikacji oraz struktura i poprawnosc kodu.
 
 ## Zakres przygotowanego projektu
 
