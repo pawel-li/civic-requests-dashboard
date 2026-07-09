@@ -6,23 +6,18 @@ Twoim zadaniem jest zbudowanie uproszczonego panelu dashboardu dla urzednika, sl
 
 Nie ma jeszcze gotowego srodowiska backendowego, ale architektura zostala zaplanowana w podejsciu API-First. Warstwa sieciowa w tej aplikacji korzysta z Mock API przygotowanego na podstawie dostarczonego kontraktu OpenAPI.
 
-## Zakres implementacji
+## Zakres przygotowanego projektu
 
-- aplikacja frontendowa w Angular 22,
-- prosty dashboard do przegladania wnioskow obywatelskich,
-- wyszukiwanie zadan po tytule,
-- zmiana statusu zadania,
-- usuwanie zadania,
+- pusty scaffold aplikacji frontendowej w Angular 22,
+- frontend pozostawiony do implementacji,
 - Mock API zgodne z kontraktem `/api/v1/todos`,
-- testy e2e w Playwright,
-- testy jednostkowe w Vitest przez Angular CLI.
+- konfiguracja proxy z Angular dev server do mock backendu.
 
 ## Stack technologiczny
 
 - Angular 22 standalone application,
 - TypeScript 6,
 - SCSS,
-- Playwright Test,
 - Mock API w Node.js, bez dodatkowego frameworka backendowego.
 
 Angular 22 oczekuje Node `^22.22.3`, `^24.15.0` albo `>=26.0.0`. Projekt byl tworzony lokalnie na Node `25.9.0`, dlatego npm moze wyswietlac ostrzezenia `EBADENGINE`. Do czystego uruchomienia najlepiej uzyc Node 24 LTS albo Node 26+.
@@ -31,12 +26,6 @@ Angular 22 oczekuje Node `^22.22.3`, `^24.15.0` albo `>=26.0.0`. Projekt byl two
 
 ```bash
 npm install
-```
-
-Jednorazowo zainstaluj przegladarki Playwright:
-
-```bash
-npx playwright install
 ```
 
 ## Uruchomienie lokalne
@@ -68,22 +57,6 @@ Zaimplementowane endpointy:
 - `DELETE /todos/{id}` - usuwa zadanie i zwraca `404`, jesli zadanie juz nie istnieje.
 
 Mock API trzyma dane w pamieci procesu i okresowo dodaje nowe zadanie, aby zasymulowac zmieniajaca sie kolejke wnioskow.
-
-## Testy
-
-Testy jednostkowe:
-
-```bash
-npm test -- --watch=false
-```
-
-Testy e2e:
-
-```bash
-npm run test:e2e
-```
-
-Playwright automatycznie uruchamia Mock API oraz Angular dev server na czas testow e2e.
 
 ## Build
 
