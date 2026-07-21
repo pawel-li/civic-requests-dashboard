@@ -1,6 +1,5 @@
 # Civic Requests Dashboard
 
-## Zadanie rekrutacyjne
 Zadanie polega na implementacji frontendu pod zmocowany backend. w mock-api jest dostepna pelna dokumentacja enpointow.
 
 Twoim zadaniem jest zbudowanie uproszczonego panelu dashboardu dla urzednika, sluzacego do obslugi splywajacych wnioskow obywatelskich, na przyklad o wydanie dokumentu albo zgloszenie awarii.
